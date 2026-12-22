@@ -1,0 +1,40 @@
+{
+  "guild_id": 0,
+  "bot_token": "",
+  "checker_token": "",
+  "admin_bot_token": "",
+  "stats_bot_token": "",
+  "command_channel_id": 0,
+  "extra_delete_channel_id": 0,
+  "help_channel_id": 0,
+  "day_message_channel_id": 0,
+  "ranking_channel_id": 0,
+  "chart_channel_id": 0,
+  "moodle_user": "",
+  "moodle_pass": "",
+  "moodle_proxy": "",
+  "login_url": "https://example.invalid/login",
+  "lehrer_url": "https://example.invalid/teachers",
+  "check_interval": 300,
+  "seiten": {
+    "heute": "https://example.invalid/plan/today",
+    "morgen": "https://example.invalid/plan/tomorrow"
+  },
+  "stufen_rollen": {},
+  "klassen": {
+    "10A": {
+      "rolle_id": 0,
+      "channel_heute": 0,
+      "channel_morgen": 0
+    }
+  },
+  "upper_grade_targets": {
+    "example_group": {
+      "display_name": "Example group",
+      "plan_match": "Example group",
+      "channel_heute": 0,
+      "channel_morgen": 0
+    }
+  },
+  "wpu_kurse": {}
+}

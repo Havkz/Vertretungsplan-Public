@@ -1,0 +1,24 @@
+# Python development
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+graphify-out/
+
+# Local credentials and deployment configuration
+.env
+.env.*
+config.json
+*.webhook
+Channel_IDS.txt
+Role_IDs.txt
+
+# Runtime data and private plan exports
+lehrer.json
+stats.json
+tenor_usage.json
+checker_cache.json
+checker_*_cache.json
+rhg_weekly.json
+*.log
